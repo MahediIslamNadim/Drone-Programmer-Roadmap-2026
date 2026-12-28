@@ -1,19 +1,55 @@
-# Drone Programmer Roadmap-2026
-Drone Programmer Roadmap 2026 AI Agent দিয়ে Flight Controller, Autonomous UAV ও Robotics তৈরির সম্পূর্ণ পথ
+# Drone Programmer Roadmap 2026
 
-https://spiffy-biscuit-abed3d.netlify.app
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Interactive Roadmap](https://img.shields.io/badge/Live%20Roadmap-Netlify-00C7B7)](https://spiffy-biscuit-abed3d.netlify.app)
 
-— সব latest update সহ।এই হলো তোমার **সম্পূর্ণ আপডেটেড Drone Programmer Roadmap 2026** — তিনটা view আছে:
+AI Agent-সহায়তায় **Flight Controller**, **Autonomous UAV** ও **Robotics** শেখা এবং তৈরির সম্পূর্ণ ২০২৬ রোডম্যাপ ও বাংলাদেশ ড্রোন ইন্ডাস্ট্রি রিসার্চ রিপোর্ট।
 
-**📋 সব Phase** — ১২টা phase, click করলে details খুলবে
-**🎯 Priority Order** — কোনটা আগে শিখবে, সময়ের হিসাব সহ
-**🔧 2026 Tech Stack** — কী নতুন, কী মৃত, কী এখনো standard
+## Interactive Roadmap (Web App)
 
----
+- **Live Link:** [spiffy-biscuit-abed3d.netlify.app](https://spiffy-biscuit-abed3d.netlify.app)
 
-**Key updates যা আগের roadmap-এ ছিল না:**
-- ROS1 EOL হয়ে গেছে — শুধু ROS2
-- uXRCE-DDS এখন PX4↔ROS2 standard bridge
-- AirSim মৃত — Colosseum বা Isaac Sim+Pegasus
-- AI coding শুরু থেকেই করো, Phase 9 পর্যন্ত অপেক্ষা না করে
+তিনটি মূল ভিউতে পুরো রোডম্যাপ সাজানো আছে:
+- **সব Phase (১২টি Phase):** প্রতিটি ধাপের বিস্তারিত সিলেবাস ও প্রজেক্ট গাইডলাইন।
+- **Priority Order:** কোন বিষয় আগে শিখতে হবে এবং প্রতিটি ধাপের আনুমানিক সময়।
+- **2026 Tech Stack:** বর্তমান ইন্ডাস্ট্রি স্ট্যান্ডার্ড, নতুন টুলস ও Deprecated টেকনোলজির তুলনা।
 
+## Key 2026 Stack Updates
+
+- **ROS 2 Only:** ROS 1 ইতিমধ্যে End-of-Life (EOL)—নতুন সব রোবোটিক্স ও UAV প্রজেক্টে ROS 2 ব্যবহার করতে হবে।
+- **PX4 ↔ ROS 2 Bridge:** `uXRCE-DDS` এখন স্ট্যান্ডার্ড কমিউনিকেশন ব্রিজ।
+- **Simulation:** AirSim ডেপ্রিকেটেড—আধুনিক সিমুলেশনের জন্য **Colosseum** অথবা **NVIDIA Isaac Sim + Pegasus** ব্যবহার করা হচ্ছে।
+- **AI-First Workflow:** শেষ ধাপ পর্যন্ত অপেক্ষা না করে শুরু থেকেই AI কোডিং এজেন্ট ব্যবহার করে দ্রুত প্রোটোটাইপিং ও ডিবাগিং শেখা।
+
+## Bangladesh Drone Industry Research Report 2026
+
+এই রিপোজিটরিতে NexCore Technologies-এর স্বাধীন ইন্ডাস্ট্রি রিসার্চ রিপোর্ট [`Drone-Research.md`](./Drone-Research.md) অন্তর্ভুক্ত আছে, যেখানে রয়েছে:
+
+1. **Market Size & Growth** (Global, Asia-Pacific & Bangladesh)
+2. **Sector-Wise Opportunity Analysis** (Agriculture, Construction, Film/Media, Disaster Management, Logistics, Training)
+3. **Competitive Landscape** (Local & International Operators)
+4. **Regulatory Framework** (CAAB Regulations, Drone Categories, Licensing, Prohibited Zones & Penalties)
+5. **Financial Analysis & Unit Economics** (Startup Costs, Revenue Projections & Break-Even)
+6. **Import Duty, Supply Chain & Startup Funding Ecosystem**
+7. **SWOT Analysis, 3-Phase Business Model & Risk Mitigation**
+
+## Related Repositories
+
+- [`drone-flight-controller`](https://github.com/MahediIslamNadim/drone-flight-controller) — ESP8266 quadcopter flight controller firmware
+- [`ground-station-gui`](https://github.com/MahediIslamNadim/ground-station-gui) — NexCore Ground Station GUI with MAVLink telemetry & 3D attitude view
+- [`esp32`](https://github.com/MahediIslamNadim/esp32) — ESP32 flight controller firmware (PlatformIO)
+- [`Part-11-Drones-and-Aerodynamics`](https://github.com/MahediIslamNadim/Part-11-Drones-and-Aerodynamics) — Zero-to-PhD+ Drones & Aerodynamics curriculum
+
+## Repository Structure
+
+```text
+Drone-Programmer-Roadmap-2026/
+├── Drone-Research.md   # Bangladesh Drone Industry Research Report 2026
+├── .gitignore
+├── LICENSE             # MIT License
+└── README.md
+```
+
+## Author & License
+
+Maintained by **Mahedi Islam Nadim**. Licensed under the MIT License — see [LICENSE](./LICENSE) for details.
